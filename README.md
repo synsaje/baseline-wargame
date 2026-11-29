@@ -9,7 +9,7 @@ This repository holds the simulator, parameter register, analysis scripts, and s
 |---|---|
 | `code/` | 시뮬레이터(`sim2.py`, 경쟁사 적응 확장 `sim3.py`), 모수 대장·추출(`params_agi.py`), 패널·최선 집합(`core.py`, `stats_np.py`), 성과표 생성(`table2.py`, `table3.py`), 분석·그림 스크립트 |
 | `params/` | 모수 조사 기록(국가·주제별 출처와 값, 조회일 2026-11-28). 논문 부록 표 A1의 근거 |
-| `results2/`, `results3/` | 분석 결과 요약(JSON). 논문 수치의 출처. 용량이 큰 성과표 CSV는 넣지 않았고 아래 절차로 다시 만든다 |
+| `results2/` | 입력 파일 `keyset.json`(`extras2.py`의 R·X 단계가 읽는 전략 목록)과 점검용 샘플 `A_table_sample.csv`만 있다. 성과표 CSV와 분석 결과(JSON)는 저장소에 넣지 않았고 아래 절차로 다시 만든다 |
 | `review/coders/` | 표 1의 대조에 쓴 LLM 코더 둘의 코드북과 기록(사람 전문가의 대조가 아니다) |
 
 ## 환경
@@ -56,7 +56,11 @@ python a2b.py                      # 기준 전략, 재생성 분포, 교차 후
 | `speed_v37.py gen\|time\|conv` | `v37_timing.json`, `v37_conv.json` | Ⅳ.7, 부록 표 A8 |
 | `figs.py`, `fig_proc.py`, `fig_arch.py` | 그림 파일(`figures/`) | 그림 1~4 |
 
-`results2/`, `results3/`의 JSON은 위 스크립트가 쓰는 파일과 같은 이름이므로 다시 계산하면 덮어쓴다. 성과표 CSV는 `.gitignore`로 제외했다.
+분석 결과(JSON)와 성과표(CSV)는 저장소에 없고, 위 스크립트가 `results2/`, `results3/`에 만든다(`.gitignore`로 제외). 앞 단계의 결과를 읽는 스크립트는 순서를 지켜야 한다.
+
+- `a2b.py`는 `a1b.py`의 `results2/a1.json`과 성과표 CSV를 읽는다.
+- `extra_v22.py`와 `figs.py`는 `a2b.py`의 `results2/a2.json`을 읽고, `extra_v24.py`는 `a2.json`과 `extra_v22.py`의 `v22_extra.json`을 읽는다.
+- `v33_extra.py grid`는 `v33_extra.py panel`의 `v33_cand.json`이 있으면 읽는다.
 
 ## 모수 대장과 고정 상수
 
