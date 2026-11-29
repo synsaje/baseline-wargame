@@ -1,0 +1,63 @@
+{
+ "tv": {
+  "EC": {
+   "share": 0.8558648648091418,
+   "base_npv": 19.822372120244133,
+   "base_notv": 2.8571002853548855,
+   "sq_share": 0.7251139205222225
+  },
+  "BCS": {
+   "share": 0.88818198667788,
+   "base_npv": 22.72242826407041,
+   "base_notv": 2.5407767863427413,
+   "sq_share": 0.7600154351889834
+  }
+ },
+ "tvrank": {
+  "EC|tvm=0": {
+   "leader": "mid|high|cut|dual|base",
+   "base_rank": 4,
+   "gap": 1.0796498421066159
+  },
+  "EC|tvm=8": {
+   "leader": "low|high|cut|dual|base",
+   "base_rank": 1,
+   "gap": 0.0
+  },
+  "EC|tvm=14": {
+   "leader": "low|high|cut|dual|base",
+   "base_rank": 1,
+   "gap": 0.0
+  },
+  "BCS|tvm=0": {
+   "leader": "mid|high|cut|dual|hard",
+   "base_rank": 4,
+   "gap": 1.8815010820609332
+  },
+  "BCS|tvm=8": {
+   "leader": "low|high|cut|dual|hard",
+   "base_rank": 1,
+   "gap": 0.0
+  },
+  "BCS|tvm=14": {
+   "leader": "low|high|cut|dual|hard",
+   "base_rank": 1,
+   "gap": 0.0
+  }
+ },
+ "sens_se": {
+  "BP=5|EC": 0.37199497187995423,
+  "BP=5|BCS": 0.4291791667023296,
+  "ctrl*.6|EC": 0.2823869524217635,
+  "ctrl*.6|BCS": 0.8897271985750195,
+  "ctrl*1.4|BCS": 0.7070289911183737,
+  "defl=.03|EC": 0.30500285307471525,
+  "defl=.03|BCS": 0.4345640249088734,
+  "gamma=.05|EC": 0.46154808666733793,
+  "gamma=.05|BCS": 0.5995439801890192,
+  "lab=.6|BCS": 0.639329417182065,
+  "trust=0|BCS": 0.06806887920217096,
+  "trust=1.2|BCS": 0.8687025015491754,
+  "unrest=0|BCS": 0.7610938625223759
+ }
+}

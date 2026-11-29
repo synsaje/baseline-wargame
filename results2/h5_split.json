@@ -1,0 +1,38 @@
+{
+ "train0-29_test30-59": {
+  "c_star": "low|high|cut|dual|hard",
+  "p1_star": "mid|high|cut|CNint|base",
+  "n": 30,
+  "commit": 19.453132333333333,
+  "switch": 20.775091166666666,
+  "known": 20.311508333333336,
+  "sw_minus_commit": 1.321958833333333,
+  "se_sw_commit": 0.05255515680029554,
+  "kn_minus_commit": 0.8583759999999996,
+  "share": 1.5400696586732778
+ },
+ "train30-59_test0-29": {
+  "c_star": "low|high|cut|dual|hard",
+  "p1_star": "mid|high|cut|CNint|base",
+  "n": 30,
+  "commit": 19.8497215,
+  "switch": 21.14648883333333,
+  "known": 20.740287000000002,
+  "sw_minus_commit": 1.296767333333333,
+  "se_sw_commit": 0.05348331437447508,
+  "kn_minus_commit": 0.8905654999999998,
+  "share": 1.456116740804953
+ },
+ "insample0-59": {
+  "c_star": "low|high|cut|dual|hard",
+  "p1_star": "mid|high|cut|CNint|base",
+  "n": 60,
+  "commit": 19.65142691666666,
+  "switch": 20.960789999999996,
+  "known": 20.525897666666662,
+  "sw_minus_commit": 1.3093630833333332,
+  "se_sw_commit": 0.03720876503911091,
+  "kn_minus_commit": 0.8744707499999997,
+  "share": 1.4973206174515654
+ }
+}

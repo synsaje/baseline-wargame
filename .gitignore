@@ -1,0 +1,6 @@
+# 성과표 CSV(재생성 가능)와 캐시
+*.csv
+!results2/A_table_sample.csv
+__pycache__/
+*.tmp
+*.log

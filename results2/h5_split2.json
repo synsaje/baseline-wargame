@@ -1,0 +1,26 @@
+{
+ "train0-29_test30-59": {
+  "nobranch_path": [
+   "mid|high|cut|CNint|base",
+   "low|high|cut|dual|hard"
+  ],
+  "nobranch": 20.075648,
+  "switch": 20.775091166666666,
+  "known_path": 20.775091166666666,
+  "info_value": 0.6994431666666667,
+  "se_info": 0.028928176963672825,
+  "upper_gap": 0.6994431666666667
+ },
+ "train30-59_test0-29": {
+  "nobranch_path": [
+   "mid|high|cut|CNint|base",
+   "low|high|cut|dual|hard"
+  ],
+  "nobranch": 20.420595,
+  "switch": 21.14648883333333,
+  "known_path": 21.14648883333333,
+  "info_value": 0.7258938333333335,
+  "se_info": 0.02591294268179667,
+  "upper_gap": 0.7258938333333335
+ }
+}

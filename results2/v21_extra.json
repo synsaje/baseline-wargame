@@ -1,0 +1,54 @@
+{
+ "EC": {
+  "nocut_opt": "low|high|attrit|dual|base",
+  "nocut_npv": 17.10828428235294,
+  "full_opt": "low|high|cut|dual|base",
+  "full_npv": 20.049238094117648,
+  "nocut_loss": 2.9409538117647074,
+  "nocut_panel": "low|high|attrit|dual|enh",
+  "styles": {
+   "neutral": [
+    "low|high|cut|dual|base",
+    0.2
+   ],
+   "averse": [
+    "low|high|cut|dual|base",
+    0.2
+   ],
+   "lossavs": [
+    "low|high|cut|dual|base",
+    0.23333333333333334
+   ],
+   "optimist": [
+    "low|high|cut|dual|base",
+    0.23333333333333334
+   ]
+  }
+ },
+ "BCS": {
+  "nocut_opt": "mid|high|attrit|dual|hard",
+  "nocut_npv": 18.762473429411767,
+  "full_opt": "low|high|cut|dual|hard",
+  "full_npv": 22.518501294117648,
+  "nocut_loss": 3.7560278647058816,
+  "nocut_panel": "mid|high|attrit|dual|hard",
+  "styles": {
+   "neutral": [
+    "low|high|cut|dual|hard",
+    0.3
+   ],
+   "averse": [
+    "mid|high|cut|dual|hard",
+    0.23333333333333334
+   ],
+   "lossavs": [
+    "low|high|cut|dual|hard",
+    0.25
+   ],
+   "optimist": [
+    "low|high|cut|CNint|hard",
+    0.16666666666666666
+   ]
+  }
+ }
+}
